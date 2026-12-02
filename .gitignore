@@ -159,18 +159,23 @@ vite.config.ts.timestamp-*
 # Google OAuth credentials and tokens
 credentials.json
 *credentials*.json
+client_secret*.json
+oauth*.json
 token.json
 *token*.json
 service-account*.json
 *.pem
 *.key
+*.p12
 
 # Project logs
 logs/
-data/logs/
+data/logs/*
+!data/logs/.gitkeep
 
 # Generated data and exports
-data/exports/
+data/exports/*
+!data/exports/.gitkeep
 data/*.json
 data/*.csv
 data/*.xlsx
@@ -181,11 +186,3 @@ data/*.sqlite
 .DS_Store
 Thumbs.db
 .idea/
-
-# Keep empty project data directories
-!data/exports/.gitkeep
-!data/logs/.gitkeep
-!data/exports/
-!data/exports/.gitkeep
-!data/logs/
-!data/logs/.gitkeep
