@@ -1,0 +1,21 @@
+{
+  "name": "job-application-agent",
+  "version": "1.0.0",
+  "description": "AI-assisted job discovery and application management platform with Google Drive and Google Sheets integration.",
+  "main": "backend/index.js",
+  "type": "commonjs",
+  "private": true,
+  "scripts": {
+    "start": "node backend/index.js",
+    "dev": "node --watch backend/index.js",
+    "test": "node --test tests/"
+  },
+  "keywords": [
+    "job-application",
+    "ai-agent",
+    "google-drive",
+    "google-sheets"
+  ],
+  "author": "",
+  "license": "ISC"
+}

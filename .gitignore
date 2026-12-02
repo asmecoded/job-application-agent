@@ -155,3 +155,37 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Google OAuth credentials and tokens
+credentials.json
+*credentials*.json
+token.json
+*token*.json
+service-account*.json
+*.pem
+*.key
+
+# Project logs
+logs/
+data/logs/
+
+# Generated data and exports
+data/exports/
+data/*.json
+data/*.csv
+data/*.xlsx
+data/*.db
+data/*.sqlite
+
+# OS files
+.DS_Store
+Thumbs.db
+.idea/
+
+# Keep empty project data directories
+!data/exports/.gitkeep
+!data/logs/.gitkeep
+!data/exports/
+!data/exports/.gitkeep
+!data/logs/
+!data/logs/.gitkeep
